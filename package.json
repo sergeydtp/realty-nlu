@@ -1,1 +1,5 @@
-{  "name": "realty-nlu",  "version": "1.0.0",  "type": "module"}
+{
+  "name": "realty-nlu",
+  "version": "1.0.0",
+  "type": "module"
+}
